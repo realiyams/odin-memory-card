@@ -1,0 +1,16 @@
+.app {
+  text-align: center;
+  padding: 2rem;
+  font-family: sans-serif;
+}
+
+header {
+  margin-bottom: 2rem;
+}
+
+.scores {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  font-weight: bold;
+}
